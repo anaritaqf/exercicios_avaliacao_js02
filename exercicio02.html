@@ -47,6 +47,9 @@
             initialValue
         );
 
+        //ou
+        const somaAges = () => ages.reduce((accumulator, number) => accumulator + number, 0);
+
 
         //Faz console.log de um novo objeto que tenha as chaves de name e category iguais a companies[0], usando o destructuring de objects.
 
@@ -54,10 +57,17 @@
         const {name, category} = novoObjecto
         console.log({name, category})
 
+        //ou
+        // const { name, category } = companies[0];
+        // console.log({ name: name, category: category });
+
 
         //Faz destructuring da chave street e cria uma variável chamada street do objet person.
 
-        const {address: {street}} = person
+        const {address: {street}} = person;
+
+        //ou
+        // const { street } = person.address;
 
 
         //Cria uma função que avalia as empresas que tenham uma data de início superior a 1996 e inferior a 2004, inclusivé.
